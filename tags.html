@@ -1,14 +1,14 @@
 ---
-title: Tags
+title: Etiquetas
 permalink: /tags/
 layout: page
-excerpt: Sorted article by tags.
+excerpt: Publicaciones ordenadas por etiquetas.
 ---
 
 {%- assign sorted_tags = site.tags | sort -%}
 
 <div class="archive-tags">
-  <a class="tag-item" href="#">all</a>
+  <a class="tag-item" href="#">todas</a>
   {%- for tag in sorted_tags -%}
     {%- capture name -%}{{ tag[0] }}{%- endcapture -%}
     <a class="tag-item" href="#{{ name | slugify }}">{{ name }}</a>
