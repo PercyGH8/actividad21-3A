@@ -1,0 +1,11 @@
+- title: Inicio
+  url: /
+  external: false
+
+- title: Archivo
+  url: /archive/
+  external: false
+
+- title: Sobre mí
+  url: /about/
+  external: false
